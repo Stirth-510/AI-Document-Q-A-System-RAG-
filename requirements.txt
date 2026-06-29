@@ -1,0 +1,97 @@
+# =========================
+# Core Framework
+# =========================
+streamlit
+fastapi
+uvicorn
+python-dotenv
+
+# =========================
+# LLM Providers
+# =========================
+openai
+mistralai
+langchain
+langchain-openai
+langchain-community
+langchain-core
+
+# =========================
+# Embedding Models
+# =========================
+sentence-transformers
+huggingface-hub
+
+# =========================
+# Vector Database
+# =========================
+chromadb
+faiss-cpu
+
+# =========================
+# RAG Utilities
+# =========================
+tiktoken
+pypdf
+PyPDF2
+pdfplumber
+unstructured
+python-multipart
+
+# =========================
+# Document Loaders
+# =========================
+beautifulsoup4
+lxml
+
+# =========================
+# Data Processing
+# =========================
+numpy
+pandas
+
+# =========================
+# Tokenization & NLP
+# =========================
+nltk
+spacy
+
+# =========================
+# API Requests
+# =========================
+requests
+httpx
+
+# =========================
+# Logging & Utilities
+# =========================
+loguru
+tqdm
+
+# =========================
+# Optional OCR Support
+# =========================
+pytesseract
+Pillow
+
+# =========================
+# Environment & Config
+# =========================
+pyyaml
+
+# =========================
+# Development Tools
+# =========================
+ipykernel
+jupyter
+
+# =========================
+# Optional Reranking
+# =========================
+rank-bm25
+
+# =========================
+# Optional Evaluation
+# =========================
+ragas
+datasets
